@@ -69,7 +69,7 @@ class CalculationController extends Controller
             $data['category_id'] ?? null,
             $data['inputs']
         );
-
+        
         return response()->json([
             'id'        => $calc->id,
             'share_url' => route('share', $calc->share_token),

@@ -7,11 +7,11 @@
   <title>@yield('title') | Smart Marketing Calculator</title>
   <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Material+Symbols+Outlined" rel="stylesheet">
-  <link href="{{ asset('css/style.css') }}" rel="stylesheet">
-  <link href="{{ asset('css/theme.css') }}" rel="stylesheet">
+  <link href="{{ asset('css/style.css') }}?v={{ filemtime(public_path('css/style.css')) }}" rel="stylesheet">
+  <link href="{{ asset('css/theme.css') }}?v={{ filemtime(public_path('css/theme.css')) }}" rel="stylesheet">
   @stack('head')
 </head>
-<body class="{{ request()->routeIs('dashboard') ? 'dashboard-light' : (request()->routeIs('hpp', 'simulasi', 'riwayat') ? 'app-light' : '') }}">
+<body class="{{ request()->routeIs('dashboard') ? 'dashboard-light' : (request()->routeIs('hpp', 'simulasi', 'riwayat', 'panduan') ? 'app-light' : '') }}">
   @php $isAdmin = auth()->user()->isAdmin(); @endphp
 
   {{-- Sidebar desktop --}}
@@ -22,6 +22,7 @@
       <a href="{{ route('hpp') }}" class="{{ request()->routeIs('hpp') ? 'on' : '' }}"><span class="ms">inventory_2</span>Kalkulator HPP</a>
       <a href="{{ route('simulasi') }}" class="{{ request()->routeIs('simulasi') ? 'on' : '' }}"><span class="ms">monitoring</span>Harga, BEP &amp; Laporan</a>
       <a href="{{ route('riwayat') }}" class="{{ request()->routeIs('riwayat') ? 'on' : '' }}"><span class="ms">history</span>Riwayat</a>
+      <a href="{{ route('panduan') }}" class="{{ request()->routeIs('panduan') ? 'on' : '' }}"><span class="ms">menu_book</span>Panduan pemakaian</a>
       @if ($isAdmin)
         <small class="nav-label">Menu admin</small>
         <a href="{{ route('admin.users') }}" class="{{ request()->routeIs('admin.users*') ? 'on' : '' }}"><span class="ms">group</span>Pengguna (admin)</a>
@@ -75,6 +76,6 @@
   <div class="toast" id="ts" role="status" aria-live="polite"></div>
 
   @stack('boot')
-  <script src="{{ asset('js/calculator.js') }}"></script>
+  <script src="{{ asset('js/calculator.js') }}?v={{ filemtime(public_path('js/calculator.js')) }}"></script>
 </body>
 </html>

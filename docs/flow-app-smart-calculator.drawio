@@ -1,169 +1,173 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
-  <diagram id="flow-smart-calc" name="Flow Aplikasi Smart Marketing Calculator">
-    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1100" math="0" shadow="0">
+<mxfile host="app.diagrams.net" modified="2026-12-10T02:25:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="flow-smart-calculator" name="Alur Sistem Smart Marketing Calculator">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1050" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
 
-        <!-- Judul -->
-        <mxCell id="title" value="Flow Aplikasi - Smart Marketing Calculator" style="text;html=1;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#1e293b;" vertex="1" parent="1">
-          <mxGeometry x="40" y="20" width="440" height="30" as="geometry" />
+        <!-- Title -->
+        <mxCell id="title" value="Flowchart Alur Sistem - Smart Marketing Calculator" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1a202c;" vertex="1" parent="1">
+          <mxGeometry x="380" y="20" width="600" height="35" as="geometry" />
         </mxCell>
 
         <!-- Start -->
-        <mxCell id="start" value="Mulai (Akses /)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="250" y="70" width="140" height="45" as="geometry" />
+        <mxCell id="start" value="Buka Web (GET /)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="580" y="70" width="180" height="45" as="geometry" />
         </mxCell>
 
-        <!-- Decision: Sudah Login? -->
-        <mxCell id="dec_auth" value="Sudah Login?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="250" y="150" width="140" height="75" as="geometry" />
+        <!-- Check Login -->
+        <mxCell id="cek_login" value="Sudah Login?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="590" y="145" width="160" height="80" as="geometry" />
         </mxCell>
-
-        <!-- Login / Register -->
-        <mxCell id="login" value="Halaman Login / Register&#xa;(/login, /register)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="480" y="160" width="190" height="55" as="geometry" />
-        </mxCell>
-
-        <!-- Loading -->
-        <mxCell id="loading" value="Halaman Loading (0-100%)&#xa;(/loading)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="480" y="260" width="190" height="50" as="geometry" />
-        </mxCell>
-
-        <!-- Dashboard -->
-        <mxCell id="dashboard" value="Dashboard Ringkasan&#xa;(KPI, Grafik BEP &amp; Komposisi Biaya)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="220" y="260" width="200" height="60" as="geometry" />
-        </mxCell>
-
-        <!-- Decision: Role -->
-        <mxCell id="dec_role" value="Menu Tujuan?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="250" y="360" width="140" height="75" as="geometry" />
-        </mxCell>
-
-        <!-- Admin Branch -->
-        <mxCell id="admin" value="Panel Admin (EnsureRole:admin)&#xa;- Kelola Pengguna (/admin/pengguna)&#xa;- Master Kategori &amp; Saluran&#xa;- Log Aktivitas (/admin/log)" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=10;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
-          <mxGeometry x="490" y="355" width="230" height="85" as="geometry" />
-        </mxCell>
-
-        <!-- Kalkulator HPP -->
-        <mxCell id="hpp" value="Kalkulator HPP (/kalkulator-hpp)&#xa;Input: Bahan Baku, Kemasan, Upah,&#xa;Overhead, Volume Batch (localStorage)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="200" y="480" width="240" height="65" as="geometry" />
-        </mxCell>
-
-        <!-- Simulasi Harga & BEP -->
-        <mxCell id="simulasi" value="Simulasi Harga &amp; Laporan (/simulasi-laporan)&#xa;Atur Margin (10-80%), Target Penjualan,&#xa;&amp; Anggaran Marketing (Real-time)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="200" y="585" width="240" height="65" as="geometry" />
-        </mxCell>
-
-        <!-- Decision: Simpan? -->
-        <mxCell id="dec_save" value="Simpan ke&#xa;Riwayat?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="255" y="690" width="130" height="75" as="geometry" />
-        </mxCell>
-
-        <!-- Server Store -->
-        <mxCell id="store" value="POST /riwayat (CalculationController::store)&#xa;Validasi Input &amp; Hitung Ulang (compute)&#xa;DB::transaction (calculations + items)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="195" y="810" width="250" height="65" as="geometry" />
-        </mxCell>
-
-        <!-- Database -->
-        <mxCell id="db" value="Database&#xa;(calculations &amp;&#xa;calculation_items)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" vertex="1" parent="1">
-          <mxGeometry x="540" y="800" width="130" height="80" as="geometry" />
-        </mxCell>
-
-        <!-- Trigger Log -->
-        <mxCell id="trigger" value="Trigger DB&#xa;Catat ke activity_logs" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
-          <mxGeometry x="740" y="815" width="150" height="50" as="geometry" />
-        </mxCell>
-
-        <!-- Riwayat -->
-        <mxCell id="riwayat" value="Halaman Riwayat (/riwayat)&#xa;Filter, Paginasi, Grafik Chart.js,&#xa;Buka Ulang (?load=ID) / Hapus" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="200" y="920" width="240" height="60" as="geometry" />
-        </mxCell>
-
-        <!-- Export & Share -->
-        <mxCell id="export" value="Export PDF / Excel (.xlsx)&#xa;&amp; Share Link Publik (/hasil/{token})" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="520" y="920" width="230" height="60" as="geometry" />
-        </mxCell>
-
-        <!-- End -->
-        <mxCell id="end" value="Selesai" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="820" y="927" width="110" height="45" as="geometry" />
-        </mxCell>
-
-        <!-- Edges -->
-        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="start" target="dec_auth">
+        <mxCell id="e_start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="start" target="cek_login">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
-        <mxCell id="e2" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;" edge="1" parent="1" source="dec_auth" target="login">
+        <!-- Guest Flow (Left) -->
+        <mxCell id="login_page" value="Halaman Login (/login)&#xa;AuthController@showLogin / login" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="250" y="155" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_belum_login" value="Belum" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1;" edge="1" parent="1" source="cek_login" target="login_page">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
-        <mxCell id="e3" value="Berhasil" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;" edge="1" parent="1" source="login" target="loading">
+        <mxCell id="register_page" value="Daftar Akun (/register)&#xa;AuthController@register (role: user)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="250" y="255" width="220" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e_reg" value="Belum punya akun" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="login_page" target="register_page">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
-        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="loading" target="dashboard">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="loading_page" value="Halaman Loading (/loading)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="250" y="345" width="220" height="45" as="geometry" />
         </mxCell>
-
-        <mxCell id="e5" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;" edge="1" parent="1" source="dec_auth" target="dashboard">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-
-        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="dashboard" target="dec_role">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-
-        <mxCell id="e7" value="Admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;" edge="1" parent="1" source="dec_role" target="admin">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-
-        <mxCell id="e8" value="Hitung HPP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;" edge="1" parent="1" source="dec_role" target="hpp">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-
-        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="hpp" target="simulasi">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-
-        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="simulasi" target="dec_save">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-
-        <mxCell id="e11" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;" edge="1" parent="1" source="dec_save" target="store">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-
-        <mxCell id="e12" value="Tidak (Cukup Print / .doc)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;" edge="1" parent="1" source="dec_save" target="end">
+        <mxCell id="e_login_ok" value="Login berhasil" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="login_page" target="loading_page">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="90" y="727" />
-              <mxPoint x="90" y="1030" />
-              <mxPoint x="875" y="1030" />
+              <mxPoint x="200" y="185" />
+              <mxPoint x="200" y="368" />
             </Array>
           </mxGeometry>
         </mxCell>
 
-        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="store" target="db">
+        <!-- Dashboard -->
+        <mxCell id="dashboard" value="Dashboard (/dashboard)&#xa;Middleware: auth + EnsureRole:admin,user" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="545" y="340" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sudah_login" value="Sudah" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1;" edge="1" parent="1" source="cek_login" target="dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_loading_dash" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="loading_page" target="dashboard">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
-        <mxCell id="e14" value="AFTER INSERT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;dashed=1;" edge="1" parent="1" source="db" target="trigger">
+        <!-- Branch 1: Kalkulator HPP -->
+        <mxCell id="kalkulator" value="Kalkulator HPP (/kalkulator-hpp)&#xa;&amp; Simulasi (/simulasi-laporan)&#xa;calculator.js + localStorage" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="100" y="470" width="240" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dash_kalk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dashboard" target="kalkulator">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670" y="430" />
+              <mxPoint x="220" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="store_calc" value="Simpan (POST /riwayat)&#xa;CalculationController@store&#xa;DB::transaction (calculations + 4 items)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="100" y="575" width="240" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e_kalk_store" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kalkulator" target="store_calc">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
-        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="store" target="riwayat">
+        <mxCell id="trigger_insert" value="Trigger MySQL (AFTER INSERT)&#xa;Catat 'created' ke activity_logs" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="115" y="680" width="210" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e_store_trig" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="store_calc" target="trigger_insert">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
-        <mxCell id="e16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="riwayat" target="export">
+        <mxCell id="share_public" value="Link Share Publik (/hasil/{token})&#xa;CalculationController@share (Tanpa Login)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="100" y="785" width="240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e_trig_share" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="trigger_insert" target="share_public">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
-        <mxCell id="e17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="export" target="end">
+        <!-- Branch 2: Riwayat & Export -->
+        <mxCell id="riwayat" value="Riwayat (/riwayat)&#xa;CalculationController@index&#xa;Filter, Kategori, Grafik Chart.js" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="470" width="230" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dash_riw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dashboard" target="riwayat">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670" y="430" />
+              <mxPoint x="565" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="export_files" value="Export Excel / PDF&#xa;ExportController (excel, excelOne, pdf, pdfOne)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="575" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_riw_exp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="riwayat" target="export_files">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+
+        <mxCell id="delete_calc" value="Hapus Riwayat (DELETE /riwayat/{id})&#xa;Cascade calculation_items +&#xa;Trigger AFTER DELETE -> activity_logs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="680" width="230" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e_riw_del" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="riwayat" target="delete_calc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="502" />
+              <mxPoint x="710" y="712" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Branch 3: Admin -->
+        <mxCell id="cek_admin" value="Role = Admin?&#xa;(EnsureRole:admin)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="460" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dash_admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dashboard" target="cek_admin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670" y="430" />
+              <mxPoint x="1000" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="tolak_403" value="403 Forbidden&#xa;Akses Ditolak" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="475" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bukan_admin" value="Bukan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1;" edge="1" parent="1" source="cek_admin" target="tolak_403">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="admin_users" value="Kelola Pengguna (/admin/pengguna)&#xa;AdminController@users, updateRole, destroyUser&#xa;+ Export Semua (?semua=1)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="860" y="580" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin_ok" value="Ya (Admin)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1;" edge="1" parent="1" source="cek_admin" target="admin_users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="admin_logs" value="Log Aktivitas (/admin/log)&#xa;AdminController@logs (200 log terbaru)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="860" y="670" width="280" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin_logs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="admin_users" target="admin_logs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="admin_master" value="CRUD Data Master&#xa;/admin/kategori (CategoryController)&#xa;/admin/saluran (ChannelController)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="860" y="755" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin_master" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="admin_logs" target="admin_master">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
       </root>
     </mxGraphModel>
   </diagram>
